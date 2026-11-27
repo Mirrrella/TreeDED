@@ -1,0 +1,18 @@
+size=17
+inner
+    inner
+        inner
+            leaf "MIPT"
+            leaf "Rabbit "
+        inner
+            leaf "cat"
+            leaf "goat"
+    inner
+        leaf "Person"
+        inner
+            leaf "i"
+            inner
+                leaf "MONEY MONEY MONEY"
+                inner
+                    leaf "no"
+                    leaf "Pets"

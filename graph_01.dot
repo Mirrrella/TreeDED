@@ -1,0 +1,185 @@
+digraph G {
+  rankdir=TB;
+  bgcolor="#8a5b10";
+  splines=line;
+  nodesep=0.6;
+  ranksep=0.9;
+  node  [fontname="Helvetica", shape=none, margin=0];
+  edge  [fontname="Helvetica", arrowhead=vee, arrowsize=1.0,
+         headclip=true, tailclip=true];
+  label="Tree";
+  labelloc=t;
+  fontsize=12;
+  fontcolor="#33475b";
+  n0 [shape=none, margin=0, fontsize=12, label=<
+  <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#2650cc">
+<TR><TD COLSPAN="3">inner: grey</TD></TR>
+  <TR>
+    <TD>p:00000000</TD>
+    <TD BGCOLOR="#a5c9e9"><B>0</B></TD>
+    <TD>L:1 R:8</TD>
+  </TR>
+</TABLE>>];
+  n1 [shape=none, margin=0, fontsize=12, label=<
+  <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#40c977">
+<TR><TD COLSPAN="3">inner: Is it pretty</TD></TR>
+  <TR>
+    <TD>p:00C31470</TD>
+    <TD BGCOLOR="#a5c9e9"><B>1</B></TD>
+    <TD>L:2 R:5</TD>
+  </TR>
+</TABLE>>];
+  n2 [shape=none, margin=0, fontsize=12, label=<
+  <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#40c977">
+<TR><TD COLSPAN="3">inner: HEEEEEELPP and do not ask stupid question</TD></TR>
+  <TR>
+    <TD>p:00C31490</TD>
+    <TD BGCOLOR="#a5c9e9"><B>2</B></TD>
+    <TD>L:3 R:4</TD>
+  </TR>
+</TABLE>>];
+  n3 [shape=none, margin=0, fontsize=12, label=<
+  <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#d81684">
+<TR><TD COLSPAN="3"> <B>MIPT</B></TD></TR>
+  <TR>
+    <TD>p:00C314C8</TD>
+    <TD BGCOLOR="#a5c9e9"><B>3</B></TD>
+    <TD>L:-1 R:-1</TD>
+  </TR>
+</TABLE>>];
+  n4 [shape=none, margin=0, fontsize=12, label=<
+  <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#d81684">
+<TR><TD COLSPAN="3"> <B>Rabbit </B></TD></TR>
+  <TR>
+    <TD>p:00C314C8</TD>
+    <TD BGCOLOR="#a5c9e9"><B>4</B></TD>
+    <TD>L:-1 R:-1</TD>
+  </TR>
+</TABLE>>];
+  n5 [shape=none, margin=0, fontsize=12, label=<
+  <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#40c977">
+<TR><TD COLSPAN="3">inner: it is cute</TD></TR>
+  <TR>
+    <TD>p:00C31490</TD>
+    <TD BGCOLOR="#a5c9e9"><B>5</B></TD>
+    <TD>L:6 R:7</TD>
+  </TR>
+</TABLE>>];
+  n6 [shape=none, margin=0, fontsize=12, label=<
+  <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#d81684">
+<TR><TD COLSPAN="3"> <B>cat</B></TD></TR>
+  <TR>
+    <TD>p:00C314F8</TD>
+    <TD BGCOLOR="#a5c9e9"><B>6</B></TD>
+    <TD>L:-1 R:-1</TD>
+  </TR>
+</TABLE>>];
+  n7 [shape=none, margin=0, fontsize=12, label=<
+  <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#d81684">
+<TR><TD COLSPAN="3"> <B>goat</B></TD></TR>
+  <TR>
+    <TD>p:00C314F8</TD>
+    <TD BGCOLOR="#a5c9e9"><B>7</B></TD>
+    <TD>L:-1 R:-1</TD>
+  </TR>
+</TABLE>>];
+  n8 [shape=none, margin=0, fontsize=12, label=<
+  <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#40c977">
+<TR><TD COLSPAN="3">inner: It can be with thoughts</TD></TR>
+  <TR>
+    <TD>p:00C31470</TD>
+    <TD BGCOLOR="#a5c9e9"><B>8</B></TD>
+    <TD>L:9 R:10</TD>
+  </TR>
+</TABLE>>];
+  n9 [shape=none, margin=0, fontsize=12, label=<
+  <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#d81684">
+<TR><TD COLSPAN="3"> <B>Person</B></TD></TR>
+  <TR>
+    <TD>p:00C31590</TD>
+    <TD BGCOLOR="#a5c9e9"><B>9</B></TD>
+    <TD>L:-1 R:-1</TD>
+  </TR>
+</TABLE>>];
+  n10 [shape=none, margin=0, fontsize=12, label=<
+  <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#40c977">
+<TR><TD COLSPAN="3">inner: Is if you?</TD></TR>
+  <TR>
+    <TD>p:00C31590</TD>
+    <TD BGCOLOR="#a5c9e9"><B>10</B></TD>
+    <TD>L:11 R:12</TD>
+  </TR>
+</TABLE>>];
+  n11 [shape=none, margin=0, fontsize=12, label=<
+  <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#d81684">
+<TR><TD COLSPAN="3"> <B>i</B></TD></TR>
+  <TR>
+    <TD>p:00C31600</TD>
+    <TD BGCOLOR="#a5c9e9"><B>11</B></TD>
+    <TD>L:-1 R:-1</TD>
+  </TR>
+</TABLE>>];
+  n12 [shape=none, margin=0, fontsize=12, label=<
+  <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#40c977">
+<TR><TD COLSPAN="3">inner: is it songs</TD></TR>
+  <TR>
+    <TD>p:00C31600</TD>
+    <TD BGCOLOR="#a5c9e9"><B>12</B></TD>
+    <TD>L:13 R:14</TD>
+  </TR>
+</TABLE>>];
+  n13 [shape=none, margin=0, fontsize=12, label=<
+  <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#d81684">
+<TR><TD COLSPAN="3"> <B>MONEY MONEY MONEY</B></TD></TR>
+  <TR>
+    <TD>p:00C31668</TD>
+    <TD BGCOLOR="#a5c9e9"><B>13</B></TD>
+    <TD>L:-1 R:-1</TD>
+  </TR>
+</TABLE>>];
+  n14 [shape=none, margin=0, fontsize=12, label=<
+  <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#40c977">
+<TR><TD COLSPAN="3">inner: no</TD></TR>
+  <TR>
+    <TD>p:00C31668</TD>
+    <TD BGCOLOR="#a5c9e9"><B>14</B></TD>
+    <TD>L:15 R:16</TD>
+  </TR>
+</TABLE>>];
+  n15 [shape=none, margin=0, fontsize=12, label=<
+  <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#d81684">
+<TR><TD COLSPAN="3"> <B>no</B></TD></TR>
+  <TR>
+    <TD>p:00C304B8</TD>
+    <TD BGCOLOR="#a5c9e9"><B>15</B></TD>
+    <TD>L:-1 R:-1</TD>
+  </TR>
+</TABLE>>];
+  n16 [shape=none, margin=0, fontsize=12, label=<
+  <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#d81684">
+<TR><TD COLSPAN="3"> <B>Pets</B></TD></TR>
+  <TR>
+    <TD>p:00C304B8</TD>
+    <TD BGCOLOR="#a5c9e9"><B>16</B></TD>
+    <TD>L:-1 R:-1</TD>
+  </TR>
+</TABLE>>];
+  n0 -> n1 [color="#4a83bd", penwidth=1.6, label="L"];
+  n0 -> n8 [color="#c93279", penwidth=1.6, label="R"];
+  n1 -> n2 [color="#4a83bd", penwidth=1.6, label="L"];
+  n1 -> n5 [color="#c93279", penwidth=1.6, label="R"];
+  n2 -> n3 [color="#4a83bd", penwidth=1.6, label="L"];
+  n2 -> n4 [color="#c93279", penwidth=1.6, label="R"];
+  n5 -> n6 [color="#4a83bd", penwidth=1.6, label="L"];
+  n5 -> n7 [color="#c93279", penwidth=1.6, label="R"];
+  n8 -> n9 [color="#4a83bd", penwidth=1.6, label="L"];
+  n8 -> n10 [color="#c93279", penwidth=1.6, label="R"];
+  n10 -> n11 [color="#4a83bd", penwidth=1.6, label="L"];
+  n10 -> n12 [color="#c93279", penwidth=1.6, label="R"];
+  n12 -> n13 [color="#4a83bd", penwidth=1.6, label="L"];
+  n12 -> n14 [color="#c93279", penwidth=1.6, label="R"];
+  n14 -> n15 [color="#4a83bd", penwidth=1.6, label="L"];
+  n14 -> n16 [color="#c93279", penwidth=1.6, label="R"];
+  root [shape=plaintext, fontname="Helvetica-Bold", fontsize=11, label="root"];
+  root -> n0 [color="#ffc107", penwidth=2.0];
+}

@@ -1,0 +1,25 @@
+("grey" 
+    ("Is it pretty" 
+        ("HEEEEEELPP and do not ask stupid question" 
+            ("MIPT" () ())
+            ("Rabbit " () ())
+        )
+        ("it is cute" 
+            ("cat" () ())
+            ("goat" () ())
+        )
+    )
+    ("It can be with thoughts" 
+        ("Person" () ())
+        ("Is if you?" 
+            ("i" () ())
+            ("is it songs" 
+                ("MONEY MONEY MONEY" () ())
+                ("no" 
+                    ("no" () ())
+                    ("Pets" () ())
+                )
+            )
+        )
+    )
+)
